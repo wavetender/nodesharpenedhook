@@ -82,3 +82,33 @@ void find_shortest_path_with_wall_break() {
     int result = a < 0 ? b : (b < 0 ? a : (a < b ? a : b));
     (void)result;
 }
+
+void append_luhn_check_digit() {
+    std::string payload = "7992739871";
+    int sum = 0;
+    bool double_digit = true;
+    for (std::size_t i = payload.size(); i > 0; --i) {
+        int digit = payload[i - 1] - '0';
+        if (double_digit) {
+            digit *= 2;
+            if (digit > 9) digit -= 9;
+        }
+        sum += digit;
+        double_digit = !double_digit;
+    }
+    int check_digit = (10 - sum % 10) % 10;
+    payload += static_cast<char>('0' + check_digit);
+    int result = check_digit * 100 + static_cast<int>(payload.size());
+    (void)result;
+}
+
+void pack_bcd_digits() {
+    std::string decimal = "20261218";
+    unsigned long long packed = 0;
+    for (char c : decimal) {
+        packed = (packed << 4) | static_cast<unsigned long long>(c - '0');
+    }
+    unsigned int nibble_count = static_cast<unsigned int>(decimal.size());
+    (void)packed;
+    (void)nibble_count;
+}
