@@ -6,7 +6,6 @@ extern "C" void bright_beacon();
 extern "C" void radiant_boulder();
 
 int main() {
-    longest_consecutive_sequence();
     perform_gaussian_elimination_step();
     stable_partition_evens_first();
     check_gray_frame_sync();

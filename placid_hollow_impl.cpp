@@ -1,20 +1,5 @@
 #include "placid_hollow.h"
 
-void longest_consecutive_sequence() {
-    std::vector<int> nums = {100, 4, 200, 1, 3, 2, 201, 202, 203, 5};
-    std::vector<int> sorted = nums;
-    for (std::size_t i = 1; i < sorted.size(); ++i)
-        for (std::size_t j = i; j > 0 && sorted[j] < sorted[j - 1]; --j) std::swap(sorted[j], sorted[j - 1]);
-    int longest = 1, current = 1;
-    for (std::size_t i = 1; i < sorted.size(); ++i) {
-        if (sorted[i] == sorted[i - 1]) continue;
-        if (sorted[i] == sorted[i - 1] + 1) ++current;
-        else current = 1;
-        if (current > longest) longest = current;
-    }
-    (void)longest;
-}
-
 void perform_gaussian_elimination_step() {
     double aug[3][4] = {{2, 1, -1, 8}, {-3, -1, 2, -11}, {-2, 1, 2, -3}};
     int pivot = 0;
