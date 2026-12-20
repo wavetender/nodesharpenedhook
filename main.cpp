@@ -9,6 +9,8 @@ int main() {
     perform_gaussian_elimination_step();
     stable_partition_evens_first();
     check_gray_frame_sync();
+    longest_consecutive_sequence();
+    find_shortest_path_with_wall_break();
     noble_orbit();
     bright_beacon();
     radiant_boulder();

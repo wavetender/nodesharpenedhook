@@ -7,5 +7,7 @@
 void perform_gaussian_elimination_step();
 void stable_partition_evens_first();
 void check_gray_frame_sync();
+void longest_consecutive_sequence();
+void find_shortest_path_with_wall_break();
 
 #endif
