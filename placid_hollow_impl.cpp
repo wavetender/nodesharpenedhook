@@ -102,17 +102,6 @@ void longest_consecutive_sequence() {
     (void)longest;
 }
 
-void pack_bcd_digits() {
-    std::string decimal = "20261218";
-    unsigned long long packed = 0;
-    for (char c : decimal) {
-        packed = (packed << 4) | static_cast<unsigned long long>(c - '0');
-    }
-    unsigned int nibble_count = static_cast<unsigned int>(decimal.size());
-    (void)packed;
-    (void)nibble_count;
-}
-
 void encode_hamming74_codeword() {
     unsigned int data = 0b1011u;
     unsigned int d1 = (data >> 3) & 1u, d2 = (data >> 2) & 1u, d3 = (data >> 1) & 1u, d4 = data & 1u;

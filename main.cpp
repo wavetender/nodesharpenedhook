@@ -12,7 +12,6 @@ int main() {
     find_shortest_path_with_wall_break();
     append_luhn_check_digit();
     longest_consecutive_sequence();
-    pack_bcd_digits();
     encode_hamming74_codeword();
     count_derangements();
     noble_orbit();

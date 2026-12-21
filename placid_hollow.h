@@ -10,7 +10,6 @@ void check_gray_frame_sync();
 void find_shortest_path_with_wall_break();
 void append_luhn_check_digit();
 void longest_consecutive_sequence();
-void pack_bcd_digits();
 void encode_hamming74_codeword();
 void count_derangements();
 
