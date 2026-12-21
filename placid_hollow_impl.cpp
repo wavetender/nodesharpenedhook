@@ -112,3 +112,26 @@ void pack_bcd_digits() {
     (void)packed;
     (void)nibble_count;
 }
+
+void encode_hamming74_codeword() {
+    unsigned int data = 0b1011u;
+    unsigned int d1 = (data >> 3) & 1u, d2 = (data >> 2) & 1u, d3 = (data >> 1) & 1u, d4 = data & 1u;
+    unsigned int p1 = d1 ^ d2 ^ d4;
+    unsigned int p2 = d1 ^ d3 ^ d4;
+    unsigned int p3 = d2 ^ d3 ^ d4;
+    unsigned int codeword = (p1 << 6) | (p2 << 5) | (d1 << 4) | (p3 << 3) | (d2 << 2) | (d3 << 1) | d4;
+    unsigned int result = codeword;
+    (void)result;
+}
+
+void count_derangements() {
+    int n = 15;
+    long long factorial = 1;
+    double series = 1.0;
+    for (int k = 1; k <= n; ++k) {
+        factorial *= k;
+        series += ((k % 2 == 0) ? 1.0 : -1.0) / static_cast<double>(factorial);
+    }
+    long long derangements = static_cast<long long>(static_cast<double>(factorial) * series + 0.5);
+    (void)derangements;
+}
