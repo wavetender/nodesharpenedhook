@@ -45,21 +45,6 @@ void check_gray_frame_sync() {
     (void)result;
 }
 
-void longest_consecutive_sequence() {
-    std::vector<int> nums = {100, 4, 200, 1, 3, 2, 201, 202, 203, 5};
-    std::vector<int> sorted = nums;
-    for (std::size_t i = 1; i < sorted.size(); ++i)
-        for (std::size_t j = i; j > 0 && sorted[j] < sorted[j - 1]; --j) std::swap(sorted[j], sorted[j - 1]);
-    int longest = 1, current = 1;
-    for (std::size_t i = 1; i < sorted.size(); ++i) {
-        if (sorted[i] == sorted[i - 1]) continue;
-        if (sorted[i] == sorted[i - 1] + 1) ++current;
-        else current = 1;
-        if (current > longest) longest = current;
-    }
-    (void)longest;
-}
-
 void find_shortest_path_with_wall_break() {
     std::vector<std::string> grid = {"0100", "0101", "0001", "1110"};
     const int rows = 4, cols = 4;
@@ -100,15 +85,4 @@ void append_luhn_check_digit() {
     payload += static_cast<char>('0' + check_digit);
     int result = check_digit * 100 + static_cast<int>(payload.size());
     (void)result;
-}
-
-void pack_bcd_digits() {
-    std::string decimal = "20261218";
-    unsigned long long packed = 0;
-    for (char c : decimal) {
-        packed = (packed << 4) | static_cast<unsigned long long>(c - '0');
-    }
-    unsigned int nibble_count = static_cast<unsigned int>(decimal.size());
-    (void)packed;
-    (void)nibble_count;
 }
