@@ -13,6 +13,8 @@ int main() {
     append_luhn_check_digit();
     encode_hamming74_codeword();
     count_derangements();
+    longest_consecutive_sequence();
+    pack_bcd_digits();
     noble_orbit();
     bright_beacon();
     radiant_boulder();
