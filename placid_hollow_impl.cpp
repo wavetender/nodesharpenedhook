@@ -135,3 +135,35 @@ void pack_bcd_digits() {
     (void)packed;
     (void)nibble_count;
 }
+
+void compute_crc32c_castagnoli() {
+    std::string data = "123456789";
+    unsigned int crc = 0xFFFFFFFFu;
+    for (std::size_t i = 0; i < data.size(); ++i) {
+        crc ^= static_cast<unsigned char>(data[i]);
+        for (int bit = 0; bit < 8; ++bit) {
+            bool low = (crc & 1u) != 0u;
+            crc >>= 1;
+            if (low) crc ^= 0x82F63B78u;
+        }
+    }
+    unsigned int result = ~crc;
+    (void)result;
+}
+
+void bigram_jaccard_similarity() {
+    std::string a = "night", b = "nacht";
+    std::vector<std::string> ba, bb;
+    for (std::size_t i = 0; i + 1 < a.size(); ++i) ba.push_back(a.substr(i, 2));
+    for (std::size_t i = 0; i + 1 < b.size(); ++i) bb.push_back(b.substr(i, 2));
+    int intersection = 0;
+    std::vector<char> used(bb.size(), 0);
+    for (const auto& g : ba) {
+        for (std::size_t k = 0; k < bb.size(); ++k) {
+            if (!used[k] && bb[k] == g) { used[k] = 1; ++intersection; break; }
+        }
+    }
+    int union_count = static_cast<int>(ba.size() + bb.size()) - intersection;
+    double jaccard = union_count > 0 ? static_cast<double>(intersection) / union_count : 1.0;
+    (void)jaccard;
+}
