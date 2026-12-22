@@ -87,21 +87,6 @@ void append_luhn_check_digit() {
     (void)result;
 }
 
-void longest_consecutive_sequence() {
-    std::vector<int> nums = {100, 4, 200, 1, 3, 2, 201, 202, 203, 5};
-    std::vector<int> sorted = nums;
-    for (std::size_t i = 1; i < sorted.size(); ++i)
-        for (std::size_t j = i; j > 0 && sorted[j] < sorted[j - 1]; --j) std::swap(sorted[j], sorted[j - 1]);
-    int longest = 1, current = 1;
-    for (std::size_t i = 1; i < sorted.size(); ++i) {
-        if (sorted[i] == sorted[i - 1]) continue;
-        if (sorted[i] == sorted[i - 1] + 1) ++current;
-        else current = 1;
-        if (current > longest) longest = current;
-    }
-    (void)longest;
-}
-
 void encode_hamming74_codeword() {
     unsigned int data = 0b1011u;
     unsigned int d1 = (data >> 3) & 1u, d2 = (data >> 2) & 1u, d3 = (data >> 1) & 1u, d4 = data & 1u;

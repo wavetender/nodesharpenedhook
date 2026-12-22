@@ -11,7 +11,6 @@ int main() {
     check_gray_frame_sync();
     find_shortest_path_with_wall_break();
     append_luhn_check_digit();
-    longest_consecutive_sequence();
     encode_hamming74_codeword();
     count_derangements();
     noble_orbit();
