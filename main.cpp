@@ -18,6 +18,8 @@ int main() {
     bigram_jaccard_similarity();
     pack_bcd_digits();
     compute_round_robin_waiting();
+    find_missing_number_sum();
+    convert_text_uppercase();
     noble_orbit();
     bright_beacon();
     radiant_boulder();

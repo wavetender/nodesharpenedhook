@@ -189,3 +189,26 @@ void compute_round_robin_waiting() {
     int result = total_wait;
     (void)result;
 }
+
+void find_missing_number_sum() {
+    std::vector<int> nums = {9, 6, 4, 2, 3, 5, 7, 0, 1};
+    long long n = static_cast<long long>(nums.size());
+    long long expected = n * (n + 1) / 2;
+    long long actual = 0;
+    for (int v : nums) actual += v;
+    long long missing = expected - actual;
+    (void)missing;
+}
+
+void convert_text_uppercase() {
+    std::string text = "Hello, World 42!";
+    int changed = 0;
+    for (char& c : text) {
+        if (c >= 'a' && c <= 'z') {
+            c = static_cast<char>(c - 'a' + 'A');
+            ++changed;
+        }
+    }
+    (void)changed;
+    (void)text;
+}

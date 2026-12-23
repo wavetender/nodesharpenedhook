@@ -16,5 +16,7 @@ void compute_crc32c_castagnoli();
 void bigram_jaccard_similarity();
 void pack_bcd_digits();
 void compute_round_robin_waiting();
+void find_missing_number_sum();
+void convert_text_uppercase();
 
 #endif
