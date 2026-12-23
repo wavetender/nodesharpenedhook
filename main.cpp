@@ -16,6 +16,8 @@ int main() {
     longest_consecutive_sequence();
     compute_crc32c_castagnoli();
     bigram_jaccard_similarity();
+    pack_bcd_digits();
+    compute_round_robin_waiting();
     noble_orbit();
     bright_beacon();
     radiant_boulder();

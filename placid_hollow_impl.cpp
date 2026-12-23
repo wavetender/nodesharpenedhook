@@ -156,3 +156,36 @@ void bigram_jaccard_similarity() {
     double jaccard = union_count > 0 ? static_cast<double>(intersection) / union_count : 1.0;
     (void)jaccard;
 }
+
+void pack_bcd_digits() {
+    std::string decimal = "20261218";
+    unsigned long long packed = 0;
+    for (char c : decimal) {
+        packed = (packed << 4) | static_cast<unsigned long long>(c - '0');
+    }
+    unsigned int nibble_count = static_cast<unsigned int>(decimal.size());
+    (void)packed;
+    (void)nibble_count;
+}
+
+void compute_round_robin_waiting() {
+    std::vector<int> burst = {5, 3, 8, 2};
+    const int quantum = 2;
+    std::vector<int> remaining = burst;
+    std::vector<int> queue = {0, 1, 2, 3};
+    int elapsed = 0;
+    std::vector<int> finish(burst.size(), 0);
+    for (std::size_t guard = 0; !queue.empty() && guard < 500; ++guard) {
+        int cur = queue.front();
+        queue.erase(queue.begin());
+        int run = remaining[cur] < quantum ? remaining[cur] : quantum;
+        elapsed += run;
+        remaining[cur] -= run;
+        if (remaining[cur] > 0) queue.push_back(cur);
+        else finish[cur] = elapsed;
+    }
+    int total_wait = 0;
+    for (std::size_t i = 0; i < burst.size(); ++i) total_wait += finish[i] - burst[i];
+    int result = total_wait;
+    (void)result;
+}

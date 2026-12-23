@@ -14,5 +14,7 @@ void count_derangements();
 void longest_consecutive_sequence();
 void compute_crc32c_castagnoli();
 void bigram_jaccard_similarity();
+void pack_bcd_digits();
+void compute_round_robin_waiting();
 
 #endif
