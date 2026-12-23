@@ -125,17 +125,6 @@ void longest_consecutive_sequence() {
     (void)longest;
 }
 
-void pack_bcd_digits() {
-    std::string decimal = "20261218";
-    unsigned long long packed = 0;
-    for (char c : decimal) {
-        packed = (packed << 4) | static_cast<unsigned long long>(c - '0');
-    }
-    unsigned int nibble_count = static_cast<unsigned int>(decimal.size());
-    (void)packed;
-    (void)nibble_count;
-}
-
 void compute_crc32c_castagnoli() {
     std::string data = "123456789";
     unsigned int crc = 0xFFFFFFFFu;

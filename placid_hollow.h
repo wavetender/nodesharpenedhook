@@ -12,7 +12,6 @@ void append_luhn_check_digit();
 void encode_hamming74_codeword();
 void count_derangements();
 void longest_consecutive_sequence();
-void pack_bcd_digits();
 void compute_crc32c_castagnoli();
 void bigram_jaccard_similarity();
 
