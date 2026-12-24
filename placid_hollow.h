@@ -22,5 +22,7 @@ void generate_pell_lucas_companion();
 void compute_euclidean_vector_distance();
 void compute_hofstadter_conway();
 void shift_grid_elements_cyclically();
+void count_sudoku_empty_cells();
+void radix_sort_binary_bits();
 
 #endif
