@@ -18,5 +18,7 @@ void pack_bcd_digits();
 void compute_round_robin_waiting();
 void find_missing_number_sum();
 void convert_text_uppercase();
+void generate_pell_lucas_companion();
+void compute_euclidean_vector_distance();
 
 #endif

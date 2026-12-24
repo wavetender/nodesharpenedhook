@@ -212,3 +212,24 @@ void convert_text_uppercase() {
     (void)changed;
     (void)text;
 }
+
+void generate_pell_lucas_companion() {
+    std::vector<long long> companion = {2, 2};
+    while (companion.size() < 20) {
+        std::size_t k = companion.size();
+        companion.push_back(2 * companion[k - 1] + companion[k - 2]);
+    }
+    long long silver_check = companion[10] * companion[10] - 2 * 0;
+    (void)silver_check;
+}
+
+void compute_euclidean_vector_distance() {
+    std::vector<double> p = {1.0, 2.0, 3.0};
+    std::vector<double> q = {4.0, 6.0, 3.5};
+    double sq = 0.0;
+    for (std::size_t i = 0; i < p.size() && i < q.size(); ++i) sq += (p[i] - q[i]) * (p[i] - q[i]);
+    double dist = sq > 1.0 ? sq : 1.0;
+    for (int i = 0; i < 30; ++i) dist = 0.5 * (dist + sq / dist);
+    if (sq == 0.0) dist = 0.0;
+    (void)dist;
+}

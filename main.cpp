@@ -20,6 +20,8 @@ int main() {
     compute_round_robin_waiting();
     find_missing_number_sum();
     convert_text_uppercase();
+    generate_pell_lucas_companion();
+    compute_euclidean_vector_distance();
     noble_orbit();
     bright_beacon();
     radiant_boulder();
