@@ -233,3 +233,30 @@ void compute_euclidean_vector_distance() {
     if (sq == 0.0) dist = 0.0;
     (void)dist;
 }
+
+void compute_hofstadter_conway() {
+    const int n = 64;
+    std::vector<int> a(n + 1, 0);
+    a[1] = a[2] = 1;
+    for (int k = 3; k <= n; ++k) {
+        a[static_cast<std::size_t>(k)] = a[static_cast<std::size_t>(a[static_cast<std::size_t>(k - 1)])] + a[static_cast<std::size_t>(k - a[static_cast<std::size_t>(k - 1)])];
+    }
+    int peak = 0;
+    for (int v : a) if (v > peak) peak = v;
+    (void)peak;
+}
+
+void shift_grid_elements_cyclically() {
+    std::vector<int> flat = {1, 2, 3, 4, 5, 6, 7, 8, 9};
+    const int cols = 3;
+    int shifts = 4;
+    int n = static_cast<int>(flat.size());
+    std::vector<int> shifted(flat.size(), 0);
+    for (int k = 0; k < shifts; ++k) {
+        for (int i = 0; i < n; ++i) shifted[(i + 1) % n] = flat[i];
+        flat.swap(shifted);
+    }
+    int result = 0;
+    for (int r = 0; r < n / cols; ++r) result = result * 10 + flat[r * cols];
+    (void)result;
+}

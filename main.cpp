@@ -22,6 +22,8 @@ int main() {
     convert_text_uppercase();
     generate_pell_lucas_companion();
     compute_euclidean_vector_distance();
+    compute_hofstadter_conway();
+    shift_grid_elements_cyclically();
     noble_orbit();
     bright_beacon();
     radiant_boulder();
