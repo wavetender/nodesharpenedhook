@@ -279,3 +279,32 @@ void radix_sort_binary_bits() {
     for (std::size_t i = 0; i < nums.size(); ++i) checksum += nums[i] * static_cast<unsigned int>(i + 1);
     (void)checksum;
 }
+
+void convert_text_uppercase() {
+    std::string text = "Hello, World 42!";
+    int changed = 0;
+    for (char& c : text) {
+        if (c >= 'a' && c <= 'z') {
+            c = static_cast<char>(c - 'a' + 'A');
+            ++changed;
+        }
+    }
+    (void)changed;
+    (void)text;
+}
+
+void simulate_atm_withdrawal_states() {
+    std::vector<std::string> session = {"card", "pin_wrong", "pin_ok", "withdraw_80", "withdraw_500", "withdraw_30", "eject"};
+    int state = 0, balance = 200, dispensed = 0, pin_errors = 0;
+    for (const std::string& ev : session) {
+        if (state == 0 && ev == "card") state = 1;
+        else if (state == 1 && ev == "pin_wrong") pin_errors++;
+        else if (state == 1 && ev == "pin_ok") state = 2;
+        else if (state == 2 && ev.rfind("withdraw_", 0) == 0) {
+            int amount = std::stoi(ev.substr(9));
+            if (amount <= balance && amount % 10 == 0) { balance -= amount; dispensed += amount; }
+        } else if (ev == "eject") state = 0;
+    }
+    int result = dispensed * 10 + pin_errors + state;
+    (void)result;
+}
