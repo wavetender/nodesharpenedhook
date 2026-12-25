@@ -19,7 +19,6 @@ int main() {
     pack_bcd_digits();
     compute_round_robin_waiting();
     find_missing_number_sum();
-    convert_text_uppercase();
     generate_pell_lucas_companion();
     compute_euclidean_vector_distance();
     compute_hofstadter_conway();

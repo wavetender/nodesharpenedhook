@@ -200,19 +200,6 @@ void find_missing_number_sum() {
     (void)missing;
 }
 
-void convert_text_uppercase() {
-    std::string text = "Hello, World 42!";
-    int changed = 0;
-    for (char& c : text) {
-        if (c >= 'a' && c <= 'z') {
-            c = static_cast<char>(c - 'a' + 'A');
-            ++changed;
-        }
-    }
-    (void)changed;
-    (void)text;
-}
-
 void generate_pell_lucas_companion() {
     std::vector<long long> companion = {2, 2};
     while (companion.size() < 20) {
