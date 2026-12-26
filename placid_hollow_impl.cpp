@@ -280,19 +280,6 @@ void radix_sort_binary_bits() {
     (void)checksum;
 }
 
-void convert_text_uppercase() {
-    std::string text = "Hello, World 42!";
-    int changed = 0;
-    for (char& c : text) {
-        if (c >= 'a' && c <= 'z') {
-            c = static_cast<char>(c - 'a' + 'A');
-            ++changed;
-        }
-    }
-    (void)changed;
-    (void)text;
-}
-
 void simulate_atm_withdrawal_states() {
     std::vector<std::string> session = {"card", "pin_wrong", "pin_ok", "withdraw_80", "withdraw_500", "withdraw_30", "eject"};
     int state = 0, balance = 200, dispensed = 0, pin_errors = 0;

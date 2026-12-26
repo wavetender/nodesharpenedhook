@@ -25,7 +25,6 @@ int main() {
     shift_grid_elements_cyclically();
     count_sudoku_empty_cells();
     radix_sort_binary_bits();
-    convert_text_uppercase();
     simulate_atm_withdrawal_states();
     noble_orbit();
     bright_beacon();
