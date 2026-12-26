@@ -24,5 +24,7 @@ void shift_grid_elements_cyclically();
 void count_sudoku_empty_cells();
 void radix_sort_binary_bits();
 void simulate_atm_withdrawal_states();
+void convert_text_uppercase();
+void count_negative_numbers_sorted_grid();
 
 #endif
