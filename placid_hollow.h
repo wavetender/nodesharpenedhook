@@ -25,5 +25,7 @@ void count_sudoku_empty_cells();
 void radix_sort_binary_bits();
 void simulate_atm_withdrawal_states();
 void count_negative_numbers_sorted_grid();
+void convert_text_uppercase();
+void first_unique_character_index();
 
 #endif

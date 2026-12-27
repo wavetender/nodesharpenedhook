@@ -307,3 +307,28 @@ void count_negative_numbers_sorted_grid() {
     int result = negatives;
     (void)result;
 }
+
+void convert_text_uppercase() {
+    std::string text = "Hello, World 42!";
+    int changed = 0;
+    for (char& c : text) {
+        if (c >= 'a' && c <= 'z') {
+            c = static_cast<char>(c - 'a' + 'A');
+            ++changed;
+        }
+    }
+    (void)changed;
+    (void)text;
+}
+
+void first_unique_character_index() {
+    std::string s = "loveleetcode";
+    int counts[26] = {0};
+    for (char c : s) if (c >= 'a' && c <= 'z') ++counts[c - 'a'];
+    int index = -1;
+    for (std::size_t i = 0; i < s.size(); ++i) {
+        char c = s[i];
+        if (c >= 'a' && c <= 'z' && counts[c - 'a'] == 1) { index = static_cast<int>(i); break; }
+    }
+    (void)index;
+}
