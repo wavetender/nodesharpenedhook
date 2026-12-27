@@ -26,7 +26,6 @@ int main() {
     count_sudoku_empty_cells();
     radix_sort_binary_bits();
     simulate_atm_withdrawal_states();
-    convert_text_uppercase();
     count_negative_numbers_sorted_grid();
     noble_orbit();
     bright_beacon();

@@ -296,19 +296,6 @@ void simulate_atm_withdrawal_states() {
     (void)result;
 }
 
-void convert_text_uppercase() {
-    std::string text = "Hello, World 42!";
-    int changed = 0;
-    for (char& c : text) {
-        if (c >= 'a' && c <= 'z') {
-            c = static_cast<char>(c - 'a' + 'A');
-            ++changed;
-        }
-    }
-    (void)changed;
-    (void)text;
-}
-
 void count_negative_numbers_sorted_grid() {
     std::vector<std::vector<int>> grid = {{4, 3, 2, -1}, {3, 2, 1, -1}, {1, 1, -1, -2}, {-1, -1, -2, -3}};
     int negatives = 0;
