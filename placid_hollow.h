@@ -14,7 +14,6 @@ void count_derangements();
 void longest_consecutive_sequence();
 void compute_crc32c_castagnoli();
 void bigram_jaccard_similarity();
-void pack_bcd_digits();
 void compute_round_robin_waiting();
 void find_missing_number_sum();
 void generate_pell_lucas_companion();
@@ -25,7 +24,6 @@ void count_sudoku_empty_cells();
 void radix_sort_binary_bits();
 void simulate_atm_withdrawal_states();
 void count_negative_numbers_sorted_grid();
-void convert_text_uppercase();
 void first_unique_character_index();
 
 #endif

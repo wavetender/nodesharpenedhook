@@ -16,7 +16,6 @@ int main() {
     longest_consecutive_sequence();
     compute_crc32c_castagnoli();
     bigram_jaccard_similarity();
-    pack_bcd_digits();
     compute_round_robin_waiting();
     find_missing_number_sum();
     generate_pell_lucas_companion();
@@ -27,7 +26,6 @@ int main() {
     radix_sort_binary_bits();
     simulate_atm_withdrawal_states();
     count_negative_numbers_sorted_grid();
-    convert_text_uppercase();
     first_unique_character_index();
     noble_orbit();
     bright_beacon();
