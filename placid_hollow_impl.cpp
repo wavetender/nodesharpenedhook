@@ -308,3 +308,27 @@ void first_unique_character_index() {
     }
     (void)index;
 }
+
+void pack_bcd_digits() {
+    std::string decimal = "20261218";
+    unsigned long long packed = 0;
+    for (char c : decimal) {
+        packed = (packed << 4) | static_cast<unsigned long long>(c - '0');
+    }
+    unsigned int nibble_count = static_cast<unsigned int>(decimal.size());
+    (void)packed;
+    (void)nibble_count;
+}
+
+void convert_text_uppercase() {
+    std::string text = "Hello, World 42!";
+    int changed = 0;
+    for (char& c : text) {
+        if (c >= 'a' && c <= 'z') {
+            c = static_cast<char>(c - 'a' + 'A');
+            ++changed;
+        }
+    }
+    (void)changed;
+    (void)text;
+}

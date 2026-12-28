@@ -25,5 +25,7 @@ void radix_sort_binary_bits();
 void simulate_atm_withdrawal_states();
 void count_negative_numbers_sorted_grid();
 void first_unique_character_index();
+void pack_bcd_digits();
+void convert_text_uppercase();
 
 #endif

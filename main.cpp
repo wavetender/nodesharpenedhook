@@ -27,6 +27,8 @@ int main() {
     simulate_atm_withdrawal_states();
     count_negative_numbers_sorted_grid();
     first_unique_character_index();
+    pack_bcd_digits();
+    convert_text_uppercase();
     noble_orbit();
     bright_beacon();
     radiant_boulder();
