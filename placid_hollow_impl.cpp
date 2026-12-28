@@ -332,3 +332,33 @@ void convert_text_uppercase() {
     (void)changed;
     (void)text;
 }
+
+void longest_valid_parentheses_length() {
+    std::string s = ")()())(()())";
+    std::vector<int> stack;
+    stack.push_back(-1);
+    int longest = 0;
+    for (int i = 0; i < static_cast<int>(s.size()); ++i) {
+        if (s[static_cast<std::size_t>(i)] == '(') {
+            stack.push_back(i);
+        } else {
+            stack.pop_back();
+            if (stack.empty()) stack.push_back(i);
+            else if (i - stack.back() > longest) longest = i - stack.back();
+        }
+    }
+    (void)longest;
+}
+
+void compute_covariance_value() {
+    int xs[6] = {65, 70, 72, 80, 85, 90};
+    int ys[6] = {150, 160, 158, 170, 175, 182};
+    double mx = 0.0, my = 0.0;
+    for (int i = 0; i < 6; ++i) { mx += xs[i]; my += ys[i]; }
+    mx /= 6.0;
+    my /= 6.0;
+    double cov = 0.0;
+    for (int i = 0; i < 6; ++i) cov += (xs[i] - mx) * (ys[i] - my);
+    cov /= 5.0;
+    (void)cov;
+}

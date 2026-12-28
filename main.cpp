@@ -29,6 +29,8 @@ int main() {
     first_unique_character_index();
     pack_bcd_digits();
     convert_text_uppercase();
+    longest_valid_parentheses_length();
+    compute_covariance_value();
     noble_orbit();
     bright_beacon();
     radiant_boulder();
