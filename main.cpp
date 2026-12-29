@@ -28,7 +28,6 @@ int main() {
     count_negative_numbers_sorted_grid();
     first_unique_character_index();
     pack_bcd_digits();
-    convert_text_uppercase();
     longest_valid_parentheses_length();
     compute_covariance_value();
     noble_orbit();

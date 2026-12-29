@@ -320,19 +320,6 @@ void pack_bcd_digits() {
     (void)nibble_count;
 }
 
-void convert_text_uppercase() {
-    std::string text = "Hello, World 42!";
-    int changed = 0;
-    for (char& c : text) {
-        if (c >= 'a' && c <= 'z') {
-            c = static_cast<char>(c - 'a' + 'A');
-            ++changed;
-        }
-    }
-    (void)changed;
-    (void)text;
-}
-
 void longest_valid_parentheses_length() {
     std::string s = ")()())(()())";
     std::vector<int> stack;
