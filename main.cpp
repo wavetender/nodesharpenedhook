@@ -30,6 +30,8 @@ int main() {
     pack_bcd_digits();
     longest_valid_parentheses_length();
     compute_covariance_value();
+    convert_text_uppercase();
+    detect_semiprime();
     noble_orbit();
     bright_beacon();
     radiant_boulder();

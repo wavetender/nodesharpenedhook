@@ -28,5 +28,7 @@ void first_unique_character_index();
 void pack_bcd_digits();
 void longest_valid_parentheses_length();
 void compute_covariance_value();
+void convert_text_uppercase();
+void detect_semiprime();
 
 #endif
