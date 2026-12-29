@@ -373,3 +373,39 @@ void detect_semiprime() {
     bool semiprime = (omega == 2);
     (void)semiprime;
 }
+
+void strip_line_comments() {
+    std::string code = "int x = 5; // set x\nstd::string s = \"http://a\"; // url\nreturn x;";
+    std::string output;
+    bool in_string = false, in_comment = false;
+    for (std::size_t i = 0; i < code.size(); ++i) {
+        char c = code[i];
+        if (c == '\n') { in_comment = false; in_string = false; output.push_back(c); continue; }
+        if (in_comment) continue;
+        if (c == '"') in_string = !in_string;
+        if (!in_string && c == '/' && i + 1 < code.size() && code[i + 1] == '/') { in_comment = true; continue; }
+        output.push_back(c);
+    }
+    (void)output.size();
+}
+
+void count_inversions_merge() {
+    std::vector<int> arr = {5, 2, 9, 1, 7, 3, 8, 4, 6};
+    std::vector<int> temp(arr.size());
+    long inversions = 0;
+    for (std::size_t width = 1; width < arr.size(); width *= 2) {
+        for (std::size_t start = 0; start < arr.size(); start += 2 * width) {
+            std::size_t mid = start + width < arr.size() ? start + width : arr.size();
+            std::size_t end = start + 2 * width < arr.size() ? start + 2 * width : arr.size();
+            std::size_t l = start, r = mid, k = start;
+            while (l < mid && r < end) {
+                if (arr[l] <= arr[r]) temp[k++] = arr[l++];
+                else { temp[k++] = arr[r++]; inversions += static_cast<long>(mid - l); }
+            }
+            while (l < mid) temp[k++] = arr[l++];
+            while (r < end) temp[k++] = arr[r++];
+        }
+        arr = temp;
+    }
+    (void)inversions;
+}

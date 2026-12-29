@@ -32,6 +32,8 @@ int main() {
     compute_covariance_value();
     convert_text_uppercase();
     detect_semiprime();
+    strip_line_comments();
+    count_inversions_merge();
     noble_orbit();
     bright_beacon();
     radiant_boulder();

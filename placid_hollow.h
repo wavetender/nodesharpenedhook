@@ -30,5 +30,7 @@ void longest_valid_parentheses_length();
 void compute_covariance_value();
 void convert_text_uppercase();
 void detect_semiprime();
+void strip_line_comments();
+void count_inversions_merge();
 
 #endif
