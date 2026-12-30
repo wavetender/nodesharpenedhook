@@ -32,5 +32,7 @@ void convert_text_uppercase();
 void detect_semiprime();
 void strip_line_comments();
 void count_inversions_merge();
+void rot13_transform_text();
+void find_primitive_root_small();
 
 #endif

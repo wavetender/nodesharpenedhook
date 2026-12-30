@@ -409,3 +409,32 @@ void count_inversions_merge() {
     }
     (void)inversions;
 }
+
+void rot13_transform_text() {
+    std::string text = "Hello, ROT13 World";
+    for (char& c : text) {
+        char base = 0;
+        if (c >= 'a' && c <= 'z') base = 'a';
+        else if (c >= 'A' && c <= 'Z') base = 'A';
+        if (base != 0) c = static_cast<char>(base + (c - base + 13) % 26);
+    }
+    std::size_t letters = 0;
+    for (char c : text) if ((c | 32) >= 'a' && (c | 32) <= 'z') ++letters;
+    (void)letters;
+}
+
+void find_primitive_root_small() {
+    int p = 23;
+    int root = -1;
+    for (int g = 2; g < p && root < 0; ++g) {
+        std::vector<char> reached(static_cast<std::size_t>(p), 0);
+        long long v = 1;
+        int distinct = 0;
+        for (int k = 1; k < p; ++k) {
+            v = v * g % p;
+            if (!reached[static_cast<std::size_t>(v)]) { reached[static_cast<std::size_t>(v)] = 1; ++distinct; }
+        }
+        if (distinct == p - 1) root = g;
+    }
+    (void)root;
+}

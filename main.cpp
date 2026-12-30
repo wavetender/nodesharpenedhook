@@ -34,6 +34,8 @@ int main() {
     detect_semiprime();
     strip_line_comments();
     count_inversions_merge();
+    rot13_transform_text();
+    find_primitive_root_small();
     noble_orbit();
     bright_beacon();
     radiant_boulder();
