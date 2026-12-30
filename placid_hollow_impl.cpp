@@ -438,3 +438,40 @@ void find_primitive_root_small() {
     }
     (void)root;
 }
+
+void compute_moving_average() {
+    std::vector<double> series = {3, 5, 8, 13, 21, 34, 55, 89};
+    std::size_t window = 3;
+    std::vector<double> smoothed;
+    double running = 0.0;
+    for (std::size_t i = 0; i < series.size(); ++i) {
+        running += series[i];
+        if (i >= window) running -= series[i - window];
+        if (i + 1 >= window) smoothed.push_back(running / static_cast<double>(window));
+    }
+    std::size_t produced = smoothed.size();
+    (void)produced;
+}
+
+void count_knight_minimum_moves() {
+    const int size = 8;
+    int target_r = 7, target_c = 7;
+    std::vector<int> dist(size * size, -1);
+    std::vector<int> queue = {0};
+    dist[0] = 0;
+    const int dr[8] = {1, 1, -1, -1, 2, 2, -2, -2};
+    const int dc[8] = {2, -2, 2, -2, 1, -1, 1, -1};
+    for (std::size_t h = 0; h < queue.size(); ++h) {
+        int r = queue[h] / size, c = queue[h] % size;
+        for (int k = 0; k < 8; ++k) {
+            int nr = r + dr[k], nc = c + dc[k];
+            if (nr < 0 || nc < 0 || nr >= size || nc >= size || dist[nr * size + nc] >= 0) continue;
+            dist[nr * size + nc] = dist[r * size + c] + 1;
+            queue.push_back(nr * size + nc);
+        }
+    }
+    int reachable = 0;
+    for (int d : dist) if (d >= 0) reachable++;
+    int result = dist[target_r * size + target_c] * 100 + reachable;
+    (void)result;
+}

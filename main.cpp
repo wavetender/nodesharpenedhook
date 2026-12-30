@@ -36,6 +36,8 @@ int main() {
     count_inversions_merge();
     rot13_transform_text();
     find_primitive_root_small();
+    compute_moving_average();
+    count_knight_minimum_moves();
     noble_orbit();
     bright_beacon();
     radiant_boulder();
