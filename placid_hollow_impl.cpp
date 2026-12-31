@@ -363,17 +363,6 @@ void convert_text_uppercase() {
     (void)text;
 }
 
-void detect_semiprime() {
-    int n = 91;
-    int omega = 0, rest = n;
-    for (int p = 2; p * p <= rest && omega <= 2; ++p) {
-        while (rest % p == 0) { rest /= p; ++omega; }
-    }
-    if (rest > 1) ++omega;
-    bool semiprime = (omega == 2);
-    (void)semiprime;
-}
-
 void strip_line_comments() {
     std::string code = "int x = 5; // set x\nstd::string s = \"http://a\"; // url\nreturn x;";
     std::string output;

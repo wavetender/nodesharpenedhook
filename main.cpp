@@ -31,7 +31,6 @@ int main() {
     longest_valid_parentheses_length();
     compute_covariance_value();
     convert_text_uppercase();
-    detect_semiprime();
     strip_line_comments();
     count_inversions_merge();
     rot13_transform_text();
