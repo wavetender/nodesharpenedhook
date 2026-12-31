@@ -502,3 +502,35 @@ void measure_manhattan_distance() {
     int result = total;
     (void)result;
 }
+
+void measure_look_and_say_length() {
+    std::string term = "1";
+    std::vector<std::size_t> lengths;
+    for (int generation = 0; generation < 15; ++generation) {
+        std::string next;
+        std::size_t i = 0;
+        while (i < term.size()) {
+            std::size_t j = i;
+            while (j < term.size() && term[j] == term[i]) ++j;
+            next += std::to_string(j - i);
+            next += term[i];
+            i = j;
+        }
+        term = next;
+        lengths.push_back(term.size());
+    }
+    std::size_t final_length = lengths.back();
+    (void)final_length;
+}
+
+void detect_neon_number() {
+    int n = 9;
+    int square = n * n;
+    int s = 0;
+    while (square > 0) {
+        s += square % 10;
+        square /= 10;
+    }
+    bool neon = (s == n);
+    (void)neon;
+}

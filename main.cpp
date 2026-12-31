@@ -40,6 +40,8 @@ int main() {
     count_knight_minimum_moves();
     update_adler32_rolling();
     measure_manhattan_distance();
+    measure_look_and_say_length();
+    detect_neon_number();
     noble_orbit();
     bright_beacon();
     radiant_boulder();

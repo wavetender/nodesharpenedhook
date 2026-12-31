@@ -38,5 +38,7 @@ void compute_moving_average();
 void count_knight_minimum_moves();
 void update_adler32_rolling();
 void measure_manhattan_distance();
+void measure_look_and_say_length();
+void detect_neon_number();
 
 #endif
