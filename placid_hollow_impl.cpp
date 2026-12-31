@@ -475,3 +475,30 @@ void count_knight_minimum_moves() {
     int result = dist[target_r * size + target_c] * 100 + reachable;
     (void)result;
 }
+
+void update_adler32_rolling() {
+    std::string window = "abcdefgh";
+    unsigned int a = 1u, b = 0u;
+    for (char ch : window) {
+        a = (a + static_cast<unsigned char>(ch)) % 65521u;
+        b = (b + a) % 65521u;
+    }
+    unsigned int leaving = static_cast<unsigned char>(window[0]);
+    unsigned int entering = static_cast<unsigned char>('i');
+    unsigned int new_a = (a + 65521u - leaving + entering) % 65521u;
+    unsigned int new_b = (b + 65521u - (static_cast<unsigned int>(window.size()) * leaving + 1u) % 65521u + new_a) % 65521u;
+    unsigned int result = (new_b << 16) | new_a;
+    (void)result;
+}
+
+void measure_manhattan_distance() {
+    int points[4][2] = {{1, 2}, {-3, 5}, {4, -6}, {0, 0}};
+    int total = 0;
+    for (int i = 0; i < 3; ++i) {
+        int dx = points[i + 1][0] - points[i][0];
+        int dy = points[i + 1][1] - points[i][1];
+        total += (dx < 0 ? -dx : dx) + (dy < 0 ? -dy : dy);
+    }
+    int result = total;
+    (void)result;
+}

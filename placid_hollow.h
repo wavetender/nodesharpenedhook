@@ -36,5 +36,7 @@ void rot13_transform_text();
 void find_primitive_root_small();
 void compute_moving_average();
 void count_knight_minimum_moves();
+void update_adler32_rolling();
+void measure_manhattan_distance();
 
 #endif

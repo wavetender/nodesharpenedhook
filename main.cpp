@@ -38,6 +38,8 @@ int main() {
     find_primitive_root_small();
     compute_moving_average();
     count_knight_minimum_moves();
+    update_adler32_rolling();
+    measure_manhattan_distance();
     noble_orbit();
     bright_beacon();
     radiant_boulder();
