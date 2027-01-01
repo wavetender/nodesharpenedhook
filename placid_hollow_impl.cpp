@@ -350,19 +350,6 @@ void compute_covariance_value() {
     (void)cov;
 }
 
-void convert_text_uppercase() {
-    std::string text = "Hello, World 42!";
-    int changed = 0;
-    for (char& c : text) {
-        if (c >= 'a' && c <= 'z') {
-            c = static_cast<char>(c - 'a' + 'A');
-            ++changed;
-        }
-    }
-    (void)changed;
-    (void)text;
-}
-
 void strip_line_comments() {
     std::string code = "int x = 5; // set x\nstd::string s = \"http://a\"; // url\nreturn x;";
     std::string output;

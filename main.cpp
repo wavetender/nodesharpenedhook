@@ -30,7 +30,6 @@ int main() {
     pack_bcd_digits();
     longest_valid_parentheses_length();
     compute_covariance_value();
-    convert_text_uppercase();
     strip_line_comments();
     count_inversions_merge();
     rot13_transform_text();

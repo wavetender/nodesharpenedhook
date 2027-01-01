@@ -28,7 +28,6 @@ void first_unique_character_index();
 void pack_bcd_digits();
 void longest_valid_parentheses_length();
 void compute_covariance_value();
-void convert_text_uppercase();
 void strip_line_comments();
 void count_inversions_merge();
 void rot13_transform_text();
