@@ -36,7 +36,6 @@ int main() {
     rot13_transform_text();
     find_primitive_root_small();
     compute_moving_average();
-    count_knight_minimum_moves();
     update_adler32_rolling();
     measure_manhattan_distance();
     measure_look_and_say_length();
